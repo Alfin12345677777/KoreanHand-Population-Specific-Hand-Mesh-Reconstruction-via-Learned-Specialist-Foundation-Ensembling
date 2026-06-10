@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/semgcn_hybrid_m8_fresh_rot_best_rot.pth",
+  "n_samples": 3000,
+  "mpvpe_mean_mm": 6.093192688459543,
+  "mpvpe_median_mm": 5.730139576072581,
+  "mpvpe_p90_mm": 8.349764933975479,
+  "f_at_5mm": 0.5090852613538989,
+  "f_at_15mm": 0.9552373607540703
+}

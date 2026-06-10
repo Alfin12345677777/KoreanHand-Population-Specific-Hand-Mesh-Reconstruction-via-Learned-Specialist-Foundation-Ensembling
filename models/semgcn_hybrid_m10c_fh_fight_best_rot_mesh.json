@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/semgcn_hybrid_m10c_fh_fight_best_rot.pth",
+  "n_samples": 3000,
+  "mpvpe_mean_mm": 8.529905638060741,
+  "mpvpe_median_mm": 7.981822515600078,
+  "mpvpe_p90_mm": 12.447842044806222,
+  "f_at_5mm": 0.29323607540702656,
+  "f_at_15mm": 0.8834858611825194
+}

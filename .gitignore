@@ -1,0 +1,81 @@
+# ============================================================
+# KoreanHand — .gitignore
+# ============================================================
+
+# ----- Datasets (never commit) -----
+data/
+*.tar
+*.tar.gz
+*.zip
+download.tar
+HandyModels.zip
+aihubshell
+aihubshell*
+029.*/
+# AIHub raw subject photos & consent forms
+data/korean_test/consent/
+data/korean_test/raw/*.jpg
+data/korean_test/raw/*.json
+
+# ----- Trained model checkpoints (too large, kept off repo) -----
+models/*.pth
+models/*.ckpt
+models/*.zip
+models/lora_v1_failed/
+hand_landmarker.task           # root-level MediaPipe model (kept in models/)
+
+# Whitelist small canonical model files we DO want to track:
+!models/MANO_RIGHT.pkl
+!models/hand_landmarker.task
+!models/bone_length_prior.json
+!models/k_mano_joint_regressor.json
+!models/korean_hand_skeleton.json
+!models/korean_mano_template.npz
+!models/standard_mano_template.npz
+# handy_mano_template.npz: third-party (Potamias et al., 2023) — not redistributed
+
+# ----- Generated outputs (reproducible from code + checkpoints) -----
+outputs/
+
+# ----- Python environments (must not commit) -----
+my_venv/
+hamer_venv/
+hamer_repo/
+chumpy/                        # third-party; install via pip
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ----- Temporary / scratch / experimental -----
+temp_deephand/
+temp_interhand/
+docs/                          # local note dump
+fix_venv.sh
+
+# ----- Internal notes (not for public repo) -----
+PROFESSOR_UPDATE.md
+PROFESSOR_UPDATE_v2.md
+
+# ----- Paper (kept private until publication) -----
+paper/
+
+# ----- IDE / tooling -----
+*.code-workspace
+pyrightconfig.json
+.claude/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ----- Build artifacts -----
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.tox/
+.claude/
+.claude/
+.claude/

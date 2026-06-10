@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/semgcn_hybrid_m10f_ensemble_distill_best_rot.pth",
+  "n_samples": 3000,
+  "mpvpe_mean_mm": 22.372187643345338,
+  "mpvpe_median_mm": 22.392910237030197,
+  "mpvpe_p90_mm": 26.396314527295395,
+  "f_at_5mm": 0.01756898029134533,
+  "f_at_15mm": 0.2861392459297344
+}

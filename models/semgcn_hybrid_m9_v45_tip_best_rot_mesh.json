@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/semgcn_hybrid_m9_v45_tip_best_rot.pth",
+  "n_samples": 3000,
+  "mpvpe_mean_mm": 6.640409197456659,
+  "mpvpe_median_mm": 6.316753728627228,
+  "mpvpe_p90_mm": 8.824802466418287,
+  "f_at_5mm": 0.4383084832904884,
+  "f_at_15mm": 0.9459768637532133
+}
